@@ -39,6 +39,7 @@ title = 'Базы данных'
 #### Избранные курсы и учебные ресурсы
 
 - [Плейлист по работе с SQLite от канала selfedu](https://www.youtube.com/playlist?list=PLA0M1Bcd0w8x4Inr5oYttMK6J47vxgv6J)
+- [Проверка резервной копии SQLite в режиме WAL](https://github.com/motsell/motsell-telegram-bot-vps/blob/a9674b95388e0063118d4891fbea2c09e77b9880/docs/railway-sqlite-migration.ru.md): локальный эксперимент на Python. Обе копии проходят `integrity_check`, но только согласованный снимок содержит последнюю запись. В репозитории есть воспроизводимый тест.
 - Практика:
   - Проект #3 - ["Обмен валют"](../projects/currency-exchange.md)
 
