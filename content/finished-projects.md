@@ -7,7 +7,7 @@ weight = 30
 
 Список реализаций проектов курса (и не только). Для каждого проекта указана ссылка на код, язык программирования/фреймворк, и ссылка на ревью.
 
-211 реализаций, 98 ревью.
+218 реализаций, 101 ревью.
 
 [Полная версия таблицы с реализациями проектов](https://zhukovsd.github.io/java-backend-learning-course/finished-projects) на всех языках программирования, не только Python.
 
@@ -82,10 +82,11 @@ weight = 30
 | [python_hangman](https://github.com/touddadon/python_hangman) | [touddadon](https://github.com/touddadon) | Python | 📝 [Заметки](https://github.com/Gilenor/Reviews/blob/main/Python/Hangman/touddadon/python_hangman/REVIEW.md) | Сергей [@ex_cactus](https://t.me/ex_cactus) |
 | [Gallows](https://github.com/HyPper1oN/Gallows) | [HyPper1oN](https://github.com/HyPper1oN) | Python |  |  |
 | [educational_project_hangman](https://github.com/miklanp-png/educational_project_hangman) | [miklanp-png](https://github.com/miklanp-png) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/hangman_by_miklanp-png/review.md) | Виктор [@csatom](https://t.me/csatom) |
-| [Project-1-hangman-](https://github.com/losmiqq/Project-1-hangman-) | [losmiqq](https://github.com/losmiqq) | Python |  |  |
+| [Project-1-hangman-](https://github.com/losmiqq/Project-1-hangman-) | [losmiqq](https://github.com/losmiqq) | Python | 📝 [Заметки](https://gist.github.com/OlegTihii/a391e408209363a3605f9ae821069c1b) | Ринат [@rinat_cv](https://t.me/rinat_cv) |
 | [hangman](https://github.com/Mirzopulod/hangman) | [Mirzopulod](https://github.com/Mirzopulod) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/hangman_by_Mirzopulod/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [hangman](https://github.com/jpg-aurafarm/hangman) | [jpg-aurafarm](https://github.com/jpg-aurafarm) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/hangman_by_jpg-aurafarm/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [hangman](https://github.com/ambal333/hangman) | [ambal333](https://github.com/ambal333) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/hangman_by_ambal333/review.md) | Виктор [@csatom](https://t.me/csatom) |
+| [hangman](https://github.com/rodionvitenberg-ui/hangman) | [rodionvitenberg-ui](https://github.com/rodionvitenberg-ui) | Python | 📝 [Заметки](https://gist.github.com/OlegTihii/476f59d779e8f77b77ca67df3e144d55) | Дмитрий [@DmMaff](https://t.me/DmMaff) |
 
 
 ## Симуляция
@@ -184,6 +185,8 @@ weight = 30
 | [currency-exchange](https://github.com/TheEmpressDiadema/currency-exchange) | [TheEmpressDiadema](https://github.com/TheEmpressDiadema) | Python |  |  |
 | [exchanger](https://github.com/maff1337/exchanger) | [maff1337](https://github.com/maff1337) | Python |  |  |
 | [CurrencyExchange](https://github.com/nakedborn666/CurrencyExchange) | [nakedborn666](https://github.com/nakedborn666) | Python |  |  |
+| [currency_exchange](https://github.com/ambal333/currency_exchange) | [ambal333](https://github.com/ambal333) | Python |  |  |
+| [Currency-Exchange](https://github.com/George11pro/Currency-Exchange) | [George11pro](https://github.com/George11pro) | Python |  |  |
 
 
 ## Теннисное табло
@@ -221,6 +224,8 @@ weight = 30
 | [tennis_scoreboard](https://github.com/KeshaVoz/tennis_scoreboard) | [KeshaVoz](https://github.com/KeshaVoz) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/tennis_scoreboard_by_KeshaVoz/review.md) | Василий [@Chearkov](https://t.me/Chearkov) |
 | [Tennis-Match-Scoreboard-](https://github.com/Vadim-Neshytoi/Tennis-Match-Scoreboard-) | [Vadim-Neshytoi](https://github.com/Vadim-Neshytoi) | Python |  |  |
 | [tennis-scoreboard](https://github.com/maff1337/tennis-scoreboard) | [maff1337](https://github.com/maff1337) | Python |  |  |
+| [tennis-scoreboard](https://github.com/TheEmpressDiadema/tennis-scoreboard) | [TheEmpressDiadema](https://github.com/TheEmpressDiadema) | Python |  |  |
+| [tennis-scoreboard](https://github.com/nakedborn666/tennis-scoreboard) | [nakedborn666](https://github.com/nakedborn666) | Python |  |  |
 
 
 ## Погода
@@ -265,6 +270,7 @@ weight = 30
 | [cloud-file-storage](https://gitlab.com/blazing-group1/cloud-file-storage) | [blazing-group1](https://gitlab.com/blazing-group1) | Python |  |  |
 | [cloud-storage](https://github.com/nikn808/cloud-storage) | [nikn808](https://github.com/nikn808) | Python |  |  |
 | [cloud-storage](https://gitlab.com/pet777/cloud-storage) | [pet777](https://gitlab.com/pet777) | Python |  |  |
+| [cloudstorage](https://gitlab.com/borisbarbaris/cloudstorage) | [borisbarbaris](https://gitlab.com/borisbarbaris) | Python |  |  |
 
 
 ## Планировщик задач
@@ -276,6 +282,7 @@ weight = 30
 | [TODO-App](https://github.com/userksv/TODO-App) | [userksv](https://github.com/userksv) | Python |  |  |
 | [task_tracker](https://github.com/KeshaVoz/task_tracker) | [KeshaVoz](https://github.com/KeshaVoz) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/KeshaVoz_task_tracker_review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [task-tracker](https://github.com/gomode13/task-tracker) | [gomode13](https://github.com/gomode13) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/task-tracker_by_gomode13/review.md) | Виктор [@csatom](https://t.me/csatom) |
+| [task-manager](https://gitlab.com/pet777/task-manager) | [pet777](https://gitlab.com/pet777) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/task-manager_by_pet777/review.md) | Виктор [@csatom](https://t.me/csatom) |
 
 
 ## Остальное
