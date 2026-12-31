@@ -7,7 +7,7 @@ weight = 30
 
 Список реализаций проектов курса (и не только). Для каждого проекта указана ссылка на код, язык программирования/фреймворк, и ссылка на ревью.
 
-218 реализаций, 101 ревью.
+223 реализаций, 109 ревью.
 
 [Полная версия таблицы с реализациями проектов](https://zhukovsd.github.io/java-backend-learning-course/finished-projects) на всех языках программирования, не только Python.
 
@@ -87,6 +87,7 @@ weight = 30
 | [hangman](https://github.com/jpg-aurafarm/hangman) | [jpg-aurafarm](https://github.com/jpg-aurafarm) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/hangman_by_jpg-aurafarm/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [hangman](https://github.com/ambal333/hangman) | [ambal333](https://github.com/ambal333) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/hangman_by_ambal333/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [hangman](https://github.com/rodionvitenberg-ui/hangman) | [rodionvitenberg-ui](https://github.com/rodionvitenberg-ui) | Python | 📝 [Заметки](https://gist.github.com/OlegTihii/476f59d779e8f77b77ca67df3e144d55) | Дмитрий [@DmMaff](https://t.me/DmMaff) |
+| [Viselitca_1.0](https://github.com/Kate-prog07/Viselitca_1.0) | [Kate-prog07](https://github.com/Kate-prog07) | Python | 📝 [Заметки](https://gist.github.com/Asenim/c139225bff45c0a1b6fa19dbabf2de1f) | Альф [@Asinim](https://t.me/Asinim) |
 
 
 ## Симуляция
@@ -186,7 +187,8 @@ weight = 30
 | [exchanger](https://github.com/maff1337/exchanger) | [maff1337](https://github.com/maff1337) | Python |  |  |
 | [CurrencyExchange](https://github.com/nakedborn666/CurrencyExchange) | [nakedborn666](https://github.com/nakedborn666) | Python |  |  |
 | [currency_exchange](https://github.com/ambal333/currency_exchange) | [ambal333](https://github.com/ambal333) | Python |  |  |
-| [Currency-Exchange](https://github.com/George11pro/Currency-Exchange) | [George11pro](https://github.com/George11pro) | Python |  |  |
+| [Currency-Exchange](https://github.com/George11pro/Currency-Exchange) | [George11pro](https://github.com/George11pro) | Python | 📝 [Заметки](https://gist.github.com/Asenim/49816a752a39882ee81a7f96fd76567c) | Альф [@Asinim](https://t.me/Asinim) |
+| [currency-exchange](https://github.com/vne-seti/currency-exchange) | [vne-seti](https://github.com/vne-seti) | Python | 📝 [Заметки](https://github.com/nibirietz/reviews/blob/main/currencies/review-01-ambal333.md) | Роман [@nibirietz](https://t.me/nibirietz) |
 
 
 ## Теннисное табло
@@ -222,10 +224,11 @@ weight = 30
 | [TennisMatchScoreboard](https://github.com/KhudopayMA/TennisMatchScoreboard) | [KhudopayMA](https://github.com/KhudopayMA) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/TennisMatchScoreboard_by_KhudopayMA/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [tennis_scoreboard](https://github.com/gomode13/tennis_scoreboard) | [gomode13](https://github.com/gomode13) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/tennis_scoreboard_by_gomode13/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [tennis_scoreboard](https://github.com/KeshaVoz/tennis_scoreboard) | [KeshaVoz](https://github.com/KeshaVoz) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/tennis_scoreboard_by_KeshaVoz/review.md) | Василий [@Chearkov](https://t.me/Chearkov) |
-| [Tennis-Match-Scoreboard-](https://github.com/Vadim-Neshytoi/Tennis-Match-Scoreboard-) | [Vadim-Neshytoi](https://github.com/Vadim-Neshytoi) | Python |  |  |
+| [Tennis-Match-Scoreboard-](https://github.com/Vadim-Neshytoi/Tennis-Match-Scoreboard-) | [Vadim-Neshytoi](https://github.com/Vadim-Neshytoi) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/Tennis-Match-Scoreboard_by_Vadim-Neshytoi/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [tennis-scoreboard](https://github.com/maff1337/tennis-scoreboard) | [maff1337](https://github.com/maff1337) | Python |  |  |
 | [tennis-scoreboard](https://github.com/TheEmpressDiadema/tennis-scoreboard) | [TheEmpressDiadema](https://github.com/TheEmpressDiadema) | Python |  |  |
 | [tennis-scoreboard](https://github.com/nakedborn666/tennis-scoreboard) | [nakedborn666](https://github.com/nakedborn666) | Python |  |  |
+| [tennis-scoreboard](https://github.com/nibirietz/tennis-scoreboard) | [nibirietz](https://github.com/nibirietz) | Python |  |  |
 
 
 ## Погода
@@ -263,14 +266,15 @@ weight = 30
 | [open-disk](https://github.com/nonsess/open-disk) | [nonsess](https://github.com/nonsess) | Python | 📝 [Заметки](https://gist.github.com/u-cha/687430bfe4c162932112bb10a93b73b6) | Сергей [@grandpraline](https://t.me/grandpraline) |
 | [cloud_storage](https://github.com/KeshaVoz/cloud_storage) | [KeshaVoz](https://github.com/KeshaVoz) | Python | 📝 [Заметки](https://gist.github.com/OlegTihii/c448955de96bcf453777ce77bedaa8a5) | Альф [@Asinim](https://t.me/Asinim) |
 | [cloud-storage-api](https://github.com/pocamest/cloud-storage-api) | [pocamest](https://github.com/pocamest) | Python | 📝 [Заметки](https://gist.github.com/u-cha/a542a946b75a9d85114b3f506c7841f4) | Сергей [@grandpraline](https://t.me/grandpraline) |
-| [Cloud_file_storage](https://github.com/George11pro/Cloud_file_storage) | [George11pro](https://github.com/George11pro) | Python | 📝 [Заметки](https://gist.github.com/Asenim/24aa98874ad9166150b7c12e09a2daf7) | Альф [@Asinim](https://t.me/Asinim) |
+| [Cloud_file_storage](https://github.com/George11pro/Cloud_file_storage) | [George11pro](https://github.com/George11pro) | Python | 📝 [#1](https://gist.github.com/Asenim/24aa98874ad9166150b7c12e09a2daf7), 📝 [#2](https://gist.github.com/Asenim/e57444ff0beace9ef3fe35eff5b09d05) | Альф [@Asinim](https://t.me/Asinim) |
 | [python-cloud](https://github.com/Worker2088/python-cloud) | [Worker2088](https://github.com/Worker2088) | Python | 📝 [Заметки](https://gist.github.com/OlegTihii/1c2a65444017eaca1940c64e752b332d) | Максим [@apostol_fet](https://t.me/apostol_fet) |
 | [cloud-file-storage](https://github.com/gomode13/cloud-file-storage) | [gomode13](https://github.com/gomode13) | Python |  |  |
 | [DRFiles](https://github.com/AntonFeoktistov/DRFiles) | [AntonFeoktistov](https://github.com/AntonFeoktistov) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/DRFiles_by_AntonFeoktistov/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [cloud-file-storage](https://gitlab.com/blazing-group1/cloud-file-storage) | [blazing-group1](https://gitlab.com/blazing-group1) | Python |  |  |
 | [cloud-storage](https://github.com/nikn808/cloud-storage) | [nikn808](https://github.com/nikn808) | Python |  |  |
 | [cloud-storage](https://gitlab.com/pet777/cloud-storage) | [pet777](https://gitlab.com/pet777) | Python |  |  |
-| [cloudstorage](https://gitlab.com/borisbarbaris/cloudstorage) | [borisbarbaris](https://gitlab.com/borisbarbaris) | Python |  |  |
+| [cloudstorage](https://gitlab.com/borisbarbaris/cloudstorage) | [borisbarbaris](https://gitlab.com/borisbarbaris) | Python | 📝 [Заметки](https://gist.github.com/Asenim/4d1485f63046cca367f5e678240f3f44) | Альф [@Asinim](https://t.me/Asinim) |
+| [Cloud_file_storage](https://github.com/George11pro/Cloud_file_storage) | [George11pro](https://github.com/George11pro) | Python | 📝 [#1](https://gist.github.com/Asenim/24aa98874ad9166150b7c12e09a2daf7), 📝 [#2](https://gist.github.com/Asenim/e57444ff0beace9ef3fe35eff5b09d05) | Альф [@Asinim](https://t.me/Asinim) |
 
 
 ## Планировщик задач
@@ -283,6 +287,7 @@ weight = 30
 | [task_tracker](https://github.com/KeshaVoz/task_tracker) | [KeshaVoz](https://github.com/KeshaVoz) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/KeshaVoz_task_tracker_review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [task-tracker](https://github.com/gomode13/task-tracker) | [gomode13](https://github.com/gomode13) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/task-tracker_by_gomode13/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [task-manager](https://gitlab.com/pet777/task-manager) | [pet777](https://gitlab.com/pet777) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/task-manager_by_pet777/review.md) | Виктор [@csatom](https://t.me/csatom) |
+| [task-tracker](https://github.com/blazing-band/task-tracker) | [blazing-band](https://github.com/blazing-band) | Python |  |  |
 
 
 ## Остальное
